@@ -1,0 +1,7 @@
+{
+  "rows_processed": 2049280,
+  "total_elapsed_sec": 0.1921,
+  "compute_and_write_sec": 0.1196,
+  "hourly_rows": 34589,
+  "daily_rows": 1442
+}
