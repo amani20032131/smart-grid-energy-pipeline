@@ -1,4 +1,4 @@
-# smart-grid-energy-pipeline# Smart Grid Energy Aggregation
+# Smart Grid Energy Aggregation
 
 Local energy consumption processing pipeline using Python, Pandas, and PyArrow on `household_power_consumption.txt`.
 
